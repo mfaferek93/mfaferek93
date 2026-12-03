@@ -1,4 +1,4 @@
-### Hi, I'm Michał 👋
+### Hi, I'm Michal 👋
 
 I build **[selfpatch](https://selfpatch.ai)**, the immune system for Physical AI.
 When a robot or a production line fails, selfpatch finds the real cause, ships the fix over the air and checks that it worked.
